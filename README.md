@@ -2,7 +2,7 @@
 
 **Track: Slack Agent for Good** · Built for the Slack Agent Builder Challenge
 
-> *Aasha (आशा) means "hope" in Hindi.*
+> *Aasha means hope.*
 
 ## Inspiration
 
@@ -37,6 +37,22 @@ crisis, nobody installs a new app; responders coordinate where they already are.
 6. **MCP server** — all four operations (log_incident, assign_volunteer,
    resolve_incident, get_sitrep) are exposed via the Model Context Protocol, so
    any AI agent ecosystem can plug into the same relief operation.
+
+## Demo
+
+🎬 **[Watch the demo video](docs/demo.mp4)** (2½ minutes)
+
+**Auto-triage** — a panicked plain-language message becomes a structured incident card, in-thread, in seconds:
+
+![Incident card](docs/incident-card.png)
+
+**`/sitrep`** — a live situation report written from the real database:
+
+![Situation report](docs/sitrep.png)
+
+**App Home** — mission control inside Slack:
+
+![App Home dashboard](docs/app-home.png)
 
 ## Architecture
 
